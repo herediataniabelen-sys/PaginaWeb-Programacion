@@ -1,0 +1,121 @@
+
+body {
+    background-color: #1b4761ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-image: url('portada.jpeg'); 
+    background-size: cover;               
+    background-position: center;
+    text-align: center;                   
+    padding: 20px;
+}
+
+header img {
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+    border: 3px solid #00acc1;  
+    border-radius: 50%;          
+}
+
+nav ul {
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+section {
+    background-color: #ffffff; 
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid #210cdbff;  
+}
+
+img {
+    width: 300px;
+    height: 200px;
+    margin: 10px;
+    border-radius: 10px;
+    border: 3px solid #3007e9ff;
+    display: inline;            
+}
+
+
+h1 {
+    color: #0509f5ff;
+    text-align: center;
+    font-weight: bold;
+}
+
+h2 {
+    color: #2905f1ff;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.titulo-destacado {
+    color: #ff6600;
+    font-weight: bold;
+    border-bottom: 2px solid #ff6600;
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+#servicios ul {
+    padding: 0;
+}
+#servicios li {
+    background-color: #e0f7fa;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+.ofertas {
+    margin: 10px; 
+    background-color: #f4f6f7;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.ofertas li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.oferta {
+    display: flex;
+    background-color: #f0f8ff;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin: 10px auto;
+    width: 70%;
+}
+
+input[type="text"], input[type="email"], textarea {
+    padding: 5px;
+    border: 2px solid #00acc1;
+    border-radius: 5px;
+    width: 250px;
+}
+
+footer {
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+}
+
